@@ -93,7 +93,7 @@ public class DatabaseService : IDatabaseService
         await _database.InsertAsync(course2);
         await _database.InsertAsync(course3);
         await _database.InsertAsync(course4);
-
+        
         var students = new List<Student> {
         new(){FirstName="נועם", LastName="אברהם", Email="noam@student.org", GradeLevel=11, BirthDate=new DateTime(2009,3,15)},
         new(){FirstName="מאיה", LastName="שלום", Email="maya@student.org", GradeLevel=11, BirthDate=new DateTime(2009,7,22)},
