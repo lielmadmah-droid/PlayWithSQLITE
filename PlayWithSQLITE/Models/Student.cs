@@ -24,7 +24,7 @@ public class Student
     public int GradeLevel { get; set; } = 10;
     public DateTime BirthDate { get; set; } = DateTime.Today.AddYears(-16);
 
-    [ManyToMany(typeof(Enrollment), CascadeOperations = CascadeOperation.CascadeRead | CascadeOperation.CascadeInsert)]
+    [ManyToMany(typeof(Enrollment), CascadeOperations = CascadeOperation.All)]
     public List<Course> Courses { get; set; } = new();
 
     [Ignore]

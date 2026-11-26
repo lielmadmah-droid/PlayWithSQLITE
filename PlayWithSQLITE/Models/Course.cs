@@ -27,8 +27,8 @@ public class Course
     [ManyToOne]
     public Teacher? Teacher { get; set; }
 
-    
-    [ManyToMany(typeof(Enrollment), CascadeOperations = CascadeOperation.CascadeRead)]
+
+    [ManyToMany(typeof(Enrollment), CascadeOperations = CascadeOperation.All)]
     public List<Student> Students { get; set; } = [];//[] כמו new List<Student>();
 
     [Ignore] 

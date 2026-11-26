@@ -6,7 +6,7 @@ namespace PlayWithSQLITE.Models;
 // 💡 שלב 1 (ראו מדריך 01 ותרשים ERD):
 // - אילו שני מרחבי שמות (using directives) יש לייבא לאחר התקנת החבילות היציבות?
 // - כיצד נסמן ל-SQLite שמחלקה זו מייצגת טבלה ייעודית בשם "Teachers"?
-[Table("Teacher")]
+[Table("Teachers")]
 public class Teacher
 {
     [PrimaryKey, AutoIncrement]
@@ -21,7 +21,7 @@ public class Teacher
     [MaxLength(50)]
     public string Department { get; set; } = string.Empty;
 
-    [ManyToMany(typeof(Enrollment), CascadeOperations = CascadeOperation.CascadeRead | CascadeOperation.CascadeInsert)]
+    [OneToMany(CascadeOperations = CascadeOperation.All)]
 
     public List<Course> Courses { get; set; } = new();
 
